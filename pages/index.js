@@ -63,7 +63,9 @@ export default function Home() {
             }),
           }}
         />
-        <script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
 document.addEventListener("DOMContentLoaded", function () {
   fetch("/config.json")
     .then(e => e.json())
@@ -88,7 +90,9 @@ document.addEventListener("DOMContentLoaded", function () {
     })
     .catch(e => console.error("Error loading config:", e));
 });
-</script>
+`,
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
