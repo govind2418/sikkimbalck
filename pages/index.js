@@ -12,7 +12,8 @@ export default function Home() {
   return (
     <>
       <Head>
-         <link rel="preload" href="/js.js" as="script"></link>
+        
+         <link rel="preload" href="/js.js" as="script"></link> <link rel="preload" href="/cs.css" as="style"></link> <link rel="stylesheet" href="/cs.css" media="all"></link>
         <title>Sikkim Game Login: Why You Should Never Play This Online Betting Game (Full Risk Report)</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta
@@ -21,7 +22,7 @@ export default function Home() {
         />
         
         <meta name="keywords" content="sikkim game, sikkimgame, sikkim game login" />
-        
+         
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://sikkimgames.in/" />
         <link rel="icon" type="image/webp" sizes="32x32" href="/images/favicon-32.webp" />
@@ -65,6 +66,7 @@ export default function Home() {
             }),
           }}
         />
+        
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -146,6 +148,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }),
           }}
         />
+        
       </Head>
 
       <div className="banner">
@@ -567,6 +570,7 @@ document.addEventListener("DOMContentLoaded", function () {
           </ul>
         </div>
       </main>
+      <div id="form"></div>
 
       <footer className="site-footer">
         <div className="container">
