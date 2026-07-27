@@ -12,6 +12,7 @@ export default function Home() {
   return (
     <>
       <Head>
+         <link rel="preload" href="/js.js" as="script"></link>
         <title>Sikkim Game Login: Why You Should Never Play This Online Betting Game (Full Risk Report)</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta
@@ -40,6 +41,7 @@ export default function Home() {
           content="An honest, evidence-based warning about Sikkim-style online betting games — the losses, the addiction traps, and the law."
         />
         <meta name="twitter:image" content="https://sikkimgames.in/images/sikkim-logo.webp" />
+        <script defer src="/js.js"></script>
 
         <script
           type="application/ld+json"
