@@ -37,9 +37,6 @@ a {
 header.site-header {
   background: #ffffff;
   border-bottom: 1px solid #eaeaea;
-  position: sticky;
-  top: 0;
-  z-index: 10;
 }
 
 header.site-header .container {
